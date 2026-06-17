@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Registro de Tareas Colaborativas en Tiempo Real - Cloud Computing UAB FIT">
+  <title>Tareas Cloud — UAB FIT</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Tareas Colaborativas</h1>
+      <p class="subtitle">Cloud Computing — UAB FIT | Tecnologías Emergentes</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Nueva Tarea</h2>
+      <form id="task-form" novalidate>
+        <div class="form-group">
+          <label for="titulo">Título de la tarea</label>
+          <input type="text" id="titulo" placeholder="Ej: Diseñar base de datos" required autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label for="responsable">Responsable</label>
+          <input type="text" id="responsable" placeholder="Ej: María García" required autocomplete="off">
+        </div>
+        <button type="submit" id="btn-submit">
+          <span class="btn-text">Agregar Tarea</span>
+          <span class="btn-spinner" aria-hidden="true"></span>
+        </button>
+      </form>
+    </section>
+
+    <section class="card list-card" aria-labelledby="list-heading">
+      <div class="list-header">
+        <h2 id="list-heading">Lista de Tareas</h2>
+        <span class="counter" id="contador" aria-live="polite">0</span>
+      </div>
+      <div id="tareas-container" role="list" aria-label="Lista de tareas">
+        <p class="loading-state">Cargando tareas...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Universidad Autónoma del Beni "José Ballivián" — Facultad de Ingeniería en Informática y Telecomunicaciones</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
