@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://TU_PROYECTO.supabase.co';
-const SUPABASE_ANON_KEY = 'TU_ANON_KEY_AQUI';
+const SUPABASE_URL = 'https://cditkxdcoselfugbpcpu.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_KeVmsUnDDY6BKMfOXscVHQ_Lv8xGtGp';
 
 const { createClient } = supabase;
 const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
